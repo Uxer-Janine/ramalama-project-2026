@@ -52,6 +52,3 @@ sudo ./scripts/run_examples.sh tinyllama
 # 3. Perform a hardware benchmark
 sudo ./scripts/benchmark.sh
 ```
-
-## ⚖️ License
-This project is licensed under the MIT License - see the LICENSE file for details (if applicable).
