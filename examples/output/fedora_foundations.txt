@@ -1,0 +1,9 @@
+82860a30307f8117256dbd53e4152fc2c7bc9c37dc49f187bee73d6c181af8c0
+The Fedora Project is a community-driven project that focuses on creating and distributing a free and open-source operating system based on the Linux kernel. The Four Foundations of the Fedora Project are:
+
+1. **Freedom**: The Fedora Project is committed to the principles of software freedom. This means that all software produced by the project must be free and open-source, and available under a license that allows users to modify and distribute the software as they see fit.
+2. **Friendliness**: Fedora aims to be user-friendly and accessible to a wide range of users, from beginners to experienced Linux users. This means that the project prioritizes ease of use, simplicity, and a user-centric approach to design and development.
+3. **First**: Fedora is committed to being a bleeding-edge distribution, always trying to be the first to incorporate new software and technologies. This means that the project is willing to take risks and experiment with new ideas, even if they don't work out.
+4. **Fix**: Finally, Fedora is committed to being a community-driven project, with a focus on fixing and improving existing software rather than creating new software from scratch. This means that the project prioritizes collaboration, feedback, and continuous improvement, rather than trying to reinvent the wheel.
+
+These Four Foundations guide the Fedora Project's decisions and priorities, and help to ensure that the project stays true to its core values of freedom, friendliness, innovation, and community engagement.
