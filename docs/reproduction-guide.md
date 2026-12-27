@@ -72,7 +72,7 @@ Confirm that `ramalama info` reports `"UseContainer": true` and a user-owned sto
 Clone the repository and keep all new experiment logs, outputs, and temporary files **outside** the repository so historical files in `examples/output/` are never overwritten:
 
 ```bash
-git clone https://github.com/Uxer-Janine/ramalama-project-2026.git "$HOME/ramalama-project-2026"
+git clone https://github.com/janinerobi/ramalama-project-2026.git "$HOME/ramalama-project-2026"
 mkdir -p "$HOME/ramalama-experiments/logs"
 cd "$HOME/ramalama-experiments"
 ```
