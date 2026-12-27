@@ -108,7 +108,6 @@ For every command and troubleshooting step, see [docs/reproduction-guide.md](doc
 - **CPU-only memory ceiling:** With ~7.8 GiB RAM and no GPU acceleration, 7B–8B models remain impractical; `llama3` (8B) timed out historically and was intentionally not re-attempted in the 8 GB VM.
 - **Small-model factual reliability:** TinyLlama 1.1B (trained in 2023) consistently hallucinated on niche and post-training prompts in both April and December runs (for example, describing RamaLama as a rock band nickname or an Indian dessert, and inventing Fedora foundations). Aggressive `Q2_K` quantization further degraded coherence on simple greetings.
 - **Historical OCI tag unavailability:** `oci://quay.io/ocpml/granite-7b-lab-gguf:latest` returned `HTTP/2 401` on Quay.io, preventing direct end-to-end reproduction of that specific historical OCI model (though OCI runtime pulling worked cleanly for `quay.io/ramalama/ramalama:0.26`).
-- **Licensing status:** No open-source license file has been added to this repository yet.
 
 ---
 
@@ -123,6 +122,11 @@ For every command and troubleshooting step, see [docs/reproduction-guide.md](doc
 
 ## Next Steps
 
-1. Decide on an open-source license and confirm repository publishing preferences before pushing new documentation updates.
-2. Evaluate newer small instruction-tuned models (e.g., `Qwen2.5-1.5B-Instruct` or `SmolLM2-1.7B-Instruct` at `Q4_K_M`) on the same verified VM snapshot for a controlled quality-versus-latency study.
-3. Publish the standalone [Portfolio Case Study](docs/portfolio-case-study.md) to the personal portfolio site once reviewed.
+1. Evaluate newer small instruction-tuned models (e.g., `Qwen2.5-1.5B-Instruct` or `SmolLM2-1.7B-Instruct` at `Q4_K_M`) on the same verified VM snapshot for a controlled quality-versus-latency study.
+2. Publish the standalone [Portfolio Case Study](docs/portfolio-case-study.md) to the personal portfolio site once reviewed.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
